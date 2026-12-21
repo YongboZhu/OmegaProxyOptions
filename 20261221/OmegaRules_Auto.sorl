@@ -1,0 +1,13 @@
+[SwitchyOmega Conditions]
+; Require: ZeroOmega >= 2.3.2
+; Date: 2026/12/21
+; Usage: https://github.com/FelisCatus/SwitchyOmega/wiki/RuleListUsage
+
+*.tntv2.online
+*.virustotal.com
+106.52.127.21
+110.42.33.54
+!*.teleai.com.cn
+!*.cucloud.cn
+!*.antdigital.com
+*.dsh.so
